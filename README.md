@@ -13,6 +13,16 @@ Plain static HTML and CSS. No build step, no dependencies.
 | `assets/` | `site.css` and logo files |
 | `404.html` | Not-found page |
 
+## Said & Done legal pages
+
+The privacy and terms pages for Said & Done, in all ten languages, are generated from `content/said-and-done/*.md`:
+
+```
+node tools/build-said-and-done-legal.js
+```
+
+Edit the markdown, rebuild, and commit both. Do not edit the generated HTML by hand.
+
 ## Preview locally
 
 ```
