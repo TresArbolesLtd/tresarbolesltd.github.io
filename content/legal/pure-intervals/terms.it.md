@@ -26,8 +26,8 @@ Tutti i contenuti di Pure Intervals — compresi il logo, il design dell’inter
 
 ## 5. Pagamenti
 
-- **Acquisti:** Al momento Pure Intervals non offre abbonamenti. Eventuali funzioni premium o acquisti una tantum vengono elaborati tramite l’App Store di Apple o il Google Play Store.
-- **Rimborsi:** Le richieste di rimborso sono soggette alle norme dello store di riferimento.
+- **Acquisti:** Pure Intervals si scarica gratuitamente e include una prova gratuita di 10 giorni. Al termine della prova, un acquisto una tantum sblocca l’avvio, la creazione e la condivisione degli allenamenti. Non sono previsti abbonamenti. Gli acquisti sono elaborati da Apple tramite l’App Store.
+- **Rimborsi:** Le richieste di rimborso sono gestite da Apple secondo le norme dell’App Store.
 
 ## 6. Privacy
 

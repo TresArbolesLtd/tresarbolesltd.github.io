@@ -32,10 +32,18 @@ We verkopen, verhuren of delen geen gegevens met derden. Omdat we überhaupt gee
 
 Als je meldingen inschakelt, worden ze lokaal op je apparaat aangemaakt en weergegeven om je te attenderen op wisselingen tussen de intervallen van je training. Er worden geen meldingsgegevens naar buiten verzonden.
 
+## Apple Gezondheid
+
+Als je dit toestaat, leest Pure Intervals tijdens een training je hartslag en actieve energie van de Apple Watch en slaat de app je voltooide trainingen op in de Gezondheid-app. Deze gegevens blijven op je apparaten en in de Gezondheid-app. Ze worden nooit naar ons of naar iemand anders verzonden en nooit gebruikt voor advertenties.
+
+## Aankopen
+
+De gratis proefperiode en de eenmalige ontgrendeling worden door Apple afgehandeld via de App Store. We zien je betaalgegevens nooit, en de app stuurt ons niets over wat je koopt.
+
 ## Wijzigingen in het beleid
 
-Als we dit privacybeleid ooit bijwerken, worden de wijzigingen in dit gedeelte van de website en op het bijbehorende scherm in de app weergegeven. Onze toezegging om je gegevens niet te verzamelen, verandert niet.
+Als we dit privacybeleid ooit bijwerken, worden de wijzigingen op deze pagina weergegeven. Onze toezegging om je gegevens niet te verzamelen, verandert niet.
 
-Laatst bijgewerkt: 7 maart 2026
+Laatst bijgewerkt: 19 december 2026
 
 Vragen? Neem contact met ons op via privacy@tresarbolesltd.com

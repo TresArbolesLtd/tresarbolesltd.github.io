@@ -32,10 +32,18 @@ Vi varken säljer, hyr ut eller delar någon data med tredje parter. Eftersom vi
 
 Om du aktiverar notiser skapas och levereras de lokalt på din enhet för att uppmärksamma dig på intervallbyten under träningspasset. Ingen notisdata skickas externt.
 
+## Apple Hälsa
+
+Om du tillåter det läser Pure Intervals din puls och aktiva energi från Apple Watch under ett träningspass och sparar dina avslutade träningspass i appen Hälsa. Den här datan stannar på dina enheter och i appen Hälsa. Den skickas aldrig till oss eller till någon annan, och den används aldrig för annonsering.
+
+## Köp
+
+Den kostnadsfria provperioden och engångsköpet som låser upp appen hanteras av Apple via App Store. Vi ser aldrig dina betalningsuppgifter, och appen skickar ingenting till oss om vad du köper.
+
 ## Ändringar i policyn
 
-Om vi någon gång uppdaterar den här integritetspolicyn kommer ändringarna att återges i det här avsnittet av webbplatsen och på motsvarande skärm i appen. Vårt åtagande att inte samla in din data kommer inte att ändras.
+Om vi någon gång uppdaterar den här integritetspolicyn kommer ändringarna att återges på den här sidan. Vårt åtagande att inte samla in din data kommer inte att ändras.
 
-Senast uppdaterad: 7 mars 2026
+Senast uppdaterad: 19 december 2026
 
 Frågor? Kontakta oss på privacy@tresarbolesltd.com

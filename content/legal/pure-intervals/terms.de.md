@@ -26,8 +26,8 @@ Alle Inhalte in Pure Intervals – einschließlich des Logos, der Gestaltung der
 
 ## 5. Zahlungen
 
-- **Käufe:** Pure Intervals bietet derzeit keine Abonnements an. Etwaige Premium-Funktionen oder einmalige Käufe werden über den Apple App Store oder den Google Play Store abgewickelt.
-- **Rückerstattungen:** Rückerstattungsanträge unterliegen den Richtlinien des jeweiligen App Store.
+- **Käufe:** Pure Intervals kann kostenlos heruntergeladen werden und enthält einen kostenlosen Probezeitraum von 10 Tagen. Nach dem Probezeitraum schaltet ein einmaliger Kauf das Starten, Erstellen und Teilen von Trainings frei. Es gibt keine Abonnements. Käufe werden von Apple über den App Store abgewickelt.
+- **Rückerstattungen:** Rückerstattungsanträge werden von Apple gemäß den Richtlinien des App Store bearbeitet.
 
 ## 6. Datenschutz
 

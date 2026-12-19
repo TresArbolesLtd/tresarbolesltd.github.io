@@ -32,10 +32,18 @@ Non vendiamo, non affittiamo e non condividiamo alcun dato con terze parti. Poic
 
 Se attiva le notifiche, queste vengono generate e recapitate localmente sul Suo dispositivo per avvisarLa dei cambi di intervallo durante l’allenamento. Nessun dato relativo alle notifiche viene inviato all’esterno.
 
+## App Salute
+
+Se lo consente, Pure Intervals legge la Sua frequenza cardiaca e la Sua energia attiva da Apple Watch durante un allenamento e salva i Suoi allenamenti completati nell’app Salute. Questi dati restano sui Suoi dispositivi e nell’app Salute. Non vengono mai inviati né a noi né a nessun altro, e non vengono mai utilizzati a fini pubblicitari.
+
+## Acquisti
+
+La prova gratuita e lo sblocco con acquisto una tantum sono gestiti da Apple tramite l’App Store. Non vediamo mai i Suoi dati di pagamento e l’app non ci invia nulla su ciò che Lei acquista.
+
 ## Modifiche all’informativa
 
-Se dovessimo aggiornare la presente informativa sulla privacy, le modifiche saranno riportate in questa sezione del sito web e nella schermata corrispondente all’interno dell’app. Il nostro impegno a non raccogliere i Suoi dati non cambierà.
+Se dovessimo aggiornare la presente informativa sulla privacy, le modifiche saranno riportate in questa pagina. Il nostro impegno a non raccogliere i Suoi dati non cambierà.
 
-Ultimo aggiornamento: 7 marzo 2026
+Ultimo aggiornamento: 19 dicembre 2026
 
 Domande? Ci contatti all’indirizzo privacy@tresarbolesltd.com

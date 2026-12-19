@@ -26,8 +26,8 @@ Kaikki Pure Intervals -sovelluksen sisältö – mukaan lukien logo, käyttölii
 
 ## 5. Maksut
 
-- **Ostot:** Pure Intervals ei tällä hetkellä tarjoa tilauksia. Mahdolliset premium-ominaisuudet tai kertaostot käsitellään Apple App Storen tai Google Play Kaupan kautta.
-- **Hyvitykset:** Hyvityspyyntöihin sovelletaan kyseisen sovelluskaupan käytäntöjä.
+- **Ostot:** Pure Intervals on ladattavissa ilmaiseksi, ja siihen sisältyy 10 päivän ilmainen kokeilu. Kokeilun jälkeen kertaostos avaa harjoitusten tekemisen, luomisen ja jakamisen. Tilauksia ei ole. Apple käsittelee ostot App Storen kautta.
+- **Hyvitykset:** Apple käsittelee hyvityspyynnöt App Storen käytäntöjen mukaisesti.
 
 ## 6. Tietosuoja
 

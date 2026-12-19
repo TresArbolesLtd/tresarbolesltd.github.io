@@ -26,8 +26,8 @@ Alle inhoud binnen Pure Intervals – waaronder het logo, het interfaceontwerp, 
 
 ## 5. Betalingen
 
-- **Aankopen:** Pure Intervals biedt momenteel geen abonnementen aan. Eventuele premiumfuncties of eenmalige aankopen worden verwerkt via de Apple App Store of de Google Play Store.
-- **Terugbetalingen:** Verzoeken om terugbetaling vallen onder het beleid van de betreffende app store.
+- **Aankopen:** Pure Intervals is gratis te downloaden en bevat een gratis proefperiode van 10 dagen. Na de proefperiode ontgrendelt een eenmalige aankoop het starten, maken en delen van trainingen. Er zijn geen abonnementen. Aankopen worden door Apple verwerkt via de App Store.
+- **Terugbetalingen:** Verzoeken om terugbetaling worden door Apple afgehandeld volgens het beleid van de App Store.
 
 ## 6. Privacy
 

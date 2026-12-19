@@ -32,10 +32,18 @@ Emme myy, vuokraa tai jaa mitään tietoja kolmansille osapuolille. Koska emme y
 
 Jos otat ilmoitukset käyttöön, ne luodaan ja toimitetaan paikallisesti laitteellasi, jotta ne voivat ilmoittaa sinulle harjoituksen intervallien vaihtumisesta. Ilmoitustietoja ei lähetetä laitteesi ulkopuolelle.
 
+## Apple Terveys
+
+Jos annat luvan, Pure Intervals lukee sykkeesi ja aktiivisen energiasi Apple Watchista harjoituksen aikana ja tallentaa päättyneet harjoituksesi Terveys-appiin. Nämä tiedot pysyvät laitteillasi ja Terveys-apissa. Niitä ei koskaan lähetetä meille eikä kenellekään muulle, eikä niitä koskaan käytetä mainontaan.
+
+## Ostot
+
+Apple käsittelee ilmaisen kokeilun ja toiminnot avaavan kertaostoksen App Storen kautta. Emme koskaan näe maksutietojasi, eikä sovellus lähetä meille mitään siitä, mitä ostat.
+
 ## Tietosuojakäytännön muutokset
 
-Jos päivitämme tätä tietosuojakäytäntöä, muutokset näkyvät tässä verkkosivuston osiossa ja sovelluksen vastaavassa näkymässä. Sitoumuksemme olla keräämättä tietojasi ei muutu.
+Jos päivitämme tätä tietosuojakäytäntöä, muutokset näkyvät tällä sivulla. Sitoumuksemme olla keräämättä tietojasi ei muutu.
 
-Päivitetty viimeksi: 7.3.2026
+Päivitetty viimeksi: 19.12.2026
 
 Kysyttävää? Lähetä meille sähköpostia osoitteeseen privacy@tresarbolesltd.com

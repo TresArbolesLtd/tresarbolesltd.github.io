@@ -26,8 +26,8 @@ Pure Intervals 内的所有内容（包括标志、界面设计、定制间歇�
 
 ## 5. 付款
 
-- **购买：** Pure Intervals 目前不提供订阅。任何高级功能或一次性购买均通过 Apple App Store 或 Google Play 商店处理。
-- **退款：** 退款申请受相应应用商店的政策约束。
+- **购买：** Pure Intervals 可免费下载，并包含 10 天免费试用。试用结束后，一次性购买即可解锁进行、创建和分享训练的功能。本 App 不提供订阅。购买由 Apple 通过 App Store 处理。
+- **退款：** 退款申请由 Apple 根据 App Store 的政策处理。
 
 ## 6. 隐私
 

@@ -26,8 +26,8 @@ Todo o conteúdo da Pure Intervals — incluindo o logótipo, o design da interf
 
 ## 5. Pagamentos
 
-- **Compras:** Atualmente, a Pure Intervals não oferece subscrições. Quaisquer funcionalidades premium ou compras únicas são processadas através da App Store da Apple ou da Google Play Store.
-- **Reembolsos:** Os pedidos de reembolso estão sujeitos às políticas da respetiva loja de aplicações.
+- **Compras:** A Pure Intervals é gratuita para descarregar e inclui um período experimental gratuito de 10 dias. Após o período experimental, uma compra única desbloqueia a possibilidade de realizar, criar e partilhar treinos. Não existem subscrições. As compras são processadas pela Apple através da App Store.
+- **Reembolsos:** Os pedidos de reembolso são tratados pela Apple ao abrigo das políticas da App Store.
 
 ## 6. Privacidade
 

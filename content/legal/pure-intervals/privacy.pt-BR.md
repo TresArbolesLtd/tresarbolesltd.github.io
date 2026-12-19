@@ -32,10 +32,18 @@ Não vendemos, alugamos nem compartilhamos nenhum dado com terceiros. Como nem s
 
 Se você ativar as notificações, elas serão geradas e entregues localmente no seu dispositivo para avisar você sobre as mudanças de intervalo do treino. Nenhum dado de notificações é enviado externamente.
 
+## App Saúde
+
+Se você permitir, o Pure Intervals lê a sua frequência cardíaca e a sua energia ativa do Apple Watch durante um treino e salva os seus treinos concluídos no app Saúde. Esses dados ficam nos seus dispositivos e no app Saúde. Eles nunca são enviados para nós nem para mais ninguém, e nunca são usados para fins publicitários.
+
+## Compras
+
+O teste grátis e o desbloqueio por compra única são tratados pela Apple por meio da App Store. Nunca vemos os seus dados de pagamento, e o app não nos envia nada sobre o que você compra.
+
 ## Alterações na política
 
-Se algum dia atualizarmos esta política de privacidade, as alterações serão refletidas nesta seção do site e na tela correspondente do app. O nosso compromisso de não coletar os seus dados não mudará.
+Se algum dia atualizarmos esta política de privacidade, as alterações serão refletidas nesta página. O nosso compromisso de não coletar os seus dados não mudará.
 
-Última atualização: 7 de março de 2026
+Última atualização: 19 de dezembro de 2026
 
 Dúvidas? Entre em contato conosco pelo e-mail privacy@tresarbolesltd.com

@@ -30,10 +30,18 @@ We do not sell, rent, or share any data with third parties. Since we do not coll
 
 If you enable notifications, they are generated and delivered locally on your device to alert you about workout interval changes. No notification data is sent externally.
 
+## Apple Health
+
+If you allow it, Pure Intervals reads your heart rate and active energy from Apple Watch during a workout and saves your finished workouts to Apple Health. This data stays on your devices and in Apple Health. It is never sent to us or to anyone else, and it is never used for advertising.
+
+## Purchases
+
+The free trial and the one-time unlock are handled by Apple through the App Store. We never see your payment details, and the app sends us nothing about what you buy.
+
 ## Policy Changes
 
-If we ever update this privacy policy, changes will be reflected in this section of the website and on the corresponding screen within the app. Our commitment to not collecting your data will not change.
+If we ever update this privacy policy, changes will be reflected on this page. Our commitment to not collecting your data will not change.
 
-Last updated: March 7, 2026
+Last updated: December 19, 2026
 
 Questions? Contact us at privacy@tresarbolesltd.com

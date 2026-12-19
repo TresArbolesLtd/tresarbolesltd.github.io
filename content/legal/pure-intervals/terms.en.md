@@ -24,8 +24,8 @@ All content within Pure Intervals—including the logo, interface design, custom
 
 ## 5. Payments
 
-- **Purchases:** Pure Intervals does not currently offer subscriptions. Any premium features or one-time purchases are processed through the Apple App Store or Google Play Store.
-- **Refunds:** Refund requests are subject to the policies of the respective App Store.
+- **Purchases:** Pure Intervals is free to download and includes a 10-day free trial. After the trial, a one-time purchase unlocks running, creating, and sharing workouts. There are no subscriptions. Purchases are processed by Apple through the App Store.
+- **Refunds:** Refund requests are handled by Apple under the App Store's policies.
 
 ## 6. Privacy
 

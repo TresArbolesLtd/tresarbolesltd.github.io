@@ -26,8 +26,8 @@ Allt innehåll i Pure Intervals – inklusive logotypen, gränssnittsdesignen, d
 
 ## 5. Betalningar
 
-- **Köp:** Pure Intervals erbjuder för närvarande inga prenumerationer. Eventuella premiumfunktioner eller engångsköp hanteras via Apple App Store eller Google Play Store.
-- **Återbetalningar:** Begäranden om återbetalning omfattas av policyerna för respektive appbutik.
+- **Köp:** Pure Intervals är gratis att hämta och innehåller en kostnadsfri provperiod på 10 dagar. Efter provperioden låser ett engångsköp upp möjligheten att köra, skapa och dela träningspass. Det finns inga prenumerationer. Köp hanteras av Apple via App Store.
+- **Återbetalningar:** Begäranden om återbetalning hanteras av Apple enligt App Stores policyer.
 
 ## 6. Integritet
 
