@@ -1,0 +1,136 @@
+{
+  "chrome": {
+    "brandAria": "Accueil Tres Arboles",
+    "navMain": "Principale",
+    "navFooter": "Pied de page",
+    "apps": "Apps",
+    "support": "Assistance",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "language": "Langue",
+    "copyright": "© 2026 Tres Arboles Ltd.",
+    "siteName": "Tres Arboles",
+    "titleSuffix": " — Tres Arboles",
+    "ogImageAlt": "Logo de Tres Arboles"
+  },
+  "common": {
+    "about": "À propos",
+    "comingSoon": "Bientôt disponible",
+    "getSupport": "Obtenir de l’aide",
+    "read": "Lire",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfService": "Conditions d’utilisation",
+    "appStoreBadgeAlt": "Télécharger dans l’App Store",
+    "company": "Société",
+    "addressLines": [
+      "Tres Arboles Ltd.",
+      "Charlotte, NC",
+      "États-Unis"
+    ],
+    "questionsContact": "Des questions ? Contactez-nous à l’adresse {email}"
+  },
+  "apps": {
+    "pure-intervals": {
+      "summary": "Un minuteur d’intervalles pour tous les styles d’entraînement. Créez des routines chronométrées sur mesure pour la musculation, le cardio, le HIIT et les circuits.",
+      "metaDescription": "Pure Intervals est un minuteur d’intervalles pour tous les styles d’entraînement : musculation, cardio, HIIT et circuits.",
+      "lede": "Votre entraînement. Votre minuteur. Créez des routines chronométrées sur mesure pour tous les styles d’entraînement, des séries lourdes avec temps de repos aux intervalles de cardio à haute intensité.",
+      "features": [
+        {
+          "title": "Minuteurs lisibles d’un coup d’œil",
+          "body": "De grands chiffres très contrastés, lisibles en pleine série, à l’autre bout de la salle ou pendant que vous reprenez votre souffle sur le rameur."
+        },
+        {
+          "title": "Toutes vos routines au même endroit",
+          "body": "Enregistrez chaque entraînement que vous créez. Parcourez-les, modifiez-les et lancez-les d’un simple toucher pour passer moins de temps à tout préparer."
+        },
+        {
+          "title": "À votre façon",
+          "body": "Enchaînez échauffements, séries de travail, temps de repos et cycles dans l’ordre de votre choix. Tout ce qui se chronomètre peut se programmer."
+        },
+        {
+          "title": "Confidentialité dès la conception",
+          "body": "Pas de compte, pas de suivi, pas besoin d’Internet. Vos données d’entraînement restent sur votre appareil."
+        }
+      ]
+    },
+    "said-and-done": {
+      "summary": "Une liste de tâches pour suivre ce que vous avez à faire au jour le jour et de semaine en semaine. Ajoutez des tâches à la voix et synchronisez-les entre vos appareils avec iCloud. Aucun compte requis.",
+      "metaDescription": "Said & Done est une liste de tâches pour suivre ce que vous avez à faire au jour le jour et de semaine en semaine, avec saisie vocale et synchronisation iCloud facultative.",
+      "lede": "Une liste de tâches pour suivre ce que vous avez à faire au jour le jour et de semaine en semaine. Dites ce que vous avez à faire, et cela devient une tâche.",
+      "features": [
+        {
+          "title": "Au jour le jour, semaine après semaine",
+          "body": "Notez vos tâches et suivez-les dans le temps, pour que rien ne se perde entre aujourd’hui et la semaine prochaine."
+        },
+        {
+          "title": "De la voix aux tâches",
+          "body": "Parlez naturellement : Said & Done transforme vos paroles en tâches, grâce à Apple Intelligence sur les appareils compatibles."
+        },
+        {
+          "title": "Synchronisation à la carte",
+          "body": "Activez la synchronisation iCloud pour retrouver votre liste sur tous vos appareils Apple, ou laissez-la désactivée et gardez tout sur un seul appareil."
+        },
+        {
+          "title": "Confidentialité dès la conception",
+          "body": "Pas de compte, pas de suivi, pas d’outils d’analyse. Vos tâches vous appartiennent, et nous ne les voyons jamais."
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Tres Arboles — Apps mobiles",
+    "metaDescription": "Tres Arboles Ltd. crée de petites apps mobiles spécialisées, dont Pure Intervals. Vous trouverez ici l’assistance pour nos apps, leurs politiques de confidentialité et nos coordonnées.",
+    "ogTitle": "Apps, assistance et politiques de confidentialité",
+    "headline": "De petites apps spécialisées qui font une seule chose, et la font bien.",
+    "lede": "Nous sommes un développeur indépendant d’apps mobiles pour iOS et Android. Sur ce site, vous trouverez nos apps, leurs politiques et un moyen de nous contacter.",
+    "appsHeading": "Nos apps",
+    "helpHeading": "Besoin d’aide avec une app ?",
+    "helpBody": "Écrivez-nous en précisant le nom de l’app et votre appareil. Nous lisons chaque message.",
+    "goToSupport": "Accéder à l’assistance"
+  },
+  "support": {
+    "title": "Assistance",
+    "metaDescription": "Obtenez de l’aide pour les apps Tres Arboles, dont Pure Intervals. Contactez l’assistance par e-mail.",
+    "lede": "Une question, un problème ou une idée pour l’une de nos apps ? Écrivez-nous et nous vous répondrons.",
+    "contactHeading": "Nous contacter",
+    "includeIntro": "Pour nous aider à vous répondre rapidement, veuillez indiquer :",
+    "includeItems": [
+      "Le nom et la version de l’app",
+      "Votre appareil et la version de son système d’exploitation",
+      "Ce que vous attendiez, et ce qui s’est passé à la place"
+    ],
+    "feedbackHeading": "Vos avis",
+    "feedbackBody": "Nous cherchons sans cesse à améliorer nos apps et serions ravis de connaître votre avis et vos suggestions de fonctionnalités. Envoyez-les à l’adresse d’assistance avec l’objet « Feedback »."
+  },
+  "privacyIndex": {
+    "title": "Confidentialité",
+    "metaDescription": "Politiques de confidentialité des apps Tres Arboles et de ce site web.",
+    "lede": "Chaque app a sa propre politique de confidentialité, car chacune traite les données différemment.",
+    "appPoliciesHeading": "Politiques de confidentialité des apps",
+    "websiteHeading": "Ce site web",
+    "websiteBody": "Ce site web n’utilise ni cookies, ni outils d’analyse, ni publicité, ni aucune forme de suivi, et il ne comporte ni formulaires ni comptes. Si vous nous écrivez par e-mail, nous utilisons votre message et votre adresse e-mail uniquement pour vous répondre."
+  },
+  "termsIndex": {
+    "title": "Conditions",
+    "metaDescription": "Conditions d’utilisation des apps Tres Arboles.",
+    "lede": "Chaque app a ses propres conditions d’utilisation."
+  },
+  "legal": {
+    "pure-intervals": {
+      "privacyDescription": "Politique de confidentialité de l’app Pure Intervals. Pure Intervals ne collecte, ne conserve et ne partage aucune donnée personnelle.",
+      "termsDescription": "Conditions d’utilisation de l’app Pure Intervals, exploitée par Tres Arboles Ltd."
+    },
+    "said-and-done": {
+      "privacyDescription": "Politique de confidentialité de l’app Said & Done. Tres Arboles ne collecte, ne conserve et ne partage aucune donnée personnelle.",
+      "termsDescription": "Conditions d’utilisation de l’app Said & Done, exploitée par Tres Arboles Ltd."
+    }
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "eyebrow": "404",
+    "headline": "Nous n’avons pas trouvé cette page.",
+    "body": "Elle a peut-être été déplacée. Essayez la {home} ou l’{support}.",
+    "homeLink": "page d’accueil",
+    "supportLink": "assistance"
+  }
+}

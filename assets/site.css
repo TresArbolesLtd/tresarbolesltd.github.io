@@ -107,7 +107,8 @@ p { margin: 0 0 1em; }
   .logo-dark { display: block !important; }
 }
 
-.site-nav { display: flex; gap: 26px; }
+.header-end { display: flex; align-items: center; gap: 14px 26px; flex-wrap: wrap; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
 .site-nav a {
   color: var(--ink);
   text-decoration: none;
@@ -129,15 +130,6 @@ p { margin: 0 0 1em; }
 .page-head h1 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); margin-bottom: 14px; }
 .page-head .crumb { font-size: 0.92rem; color: var(--muted); margin-bottom: 18px; }
 .page-head .crumb a { color: var(--muted); }
-.page-head .head-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px 24px;
-  flex-wrap: wrap;
-  margin-bottom: 18px;
-}
-.page-head .head-row .crumb { margin: 0; }
 .page-head .lang-note {
   font-size: 0.95rem;
   color: var(--muted);
@@ -166,7 +158,7 @@ p { margin: 0 0 1em; }
 .lang-menu summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .lang-menu ul {
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: calc(100% + 6px);
   z-index: 10;
   min-width: 210px;
@@ -187,7 +179,7 @@ p { margin: 0 0 1em; }
 .lang-menu li a:hover { background: var(--paper); }
 .lang-menu li a[aria-current="page"] { font-weight: 600; }
 .lang-menu li a[aria-current="page"]::after { content: " ✓"; color: var(--muted); }
-@media (max-width: 720px) { .lang-menu ul { left: 0; right: auto; } }
+@media (max-width: 720px) { .lang-menu ul { inset-inline-start: 0; inset-inline-end: auto; } }
 
 /* ---------- App list ---------- */
 
@@ -269,7 +261,7 @@ address { font-style: normal; color: var(--muted); }
 .prose { padding-bottom: 72px; }
 .prose > * { max-width: var(--measure); }
 .prose h2 { font-size: 1.25rem; margin: 2em 0 0.5em; }
-.prose ul { padding-left: 1.2em; margin: 0 0 1em; }
+.prose ul { padding-inline-start: 1.2em; margin: 0 0 1em; }
 .prose li { margin-bottom: 0.5em; }
 .prose .updated {
   margin-top: 2.5em;

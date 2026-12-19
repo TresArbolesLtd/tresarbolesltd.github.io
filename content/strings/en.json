@@ -1,0 +1,137 @@
+{
+  "_comment": "All website wording except legal documents. To add a language, copy this file to <lang>.json and translate every value (keep the keys, the {placeholders}, app names, email addresses, and \"Tres Arboles\"). Missing keys fall back to English.",
+  "chrome": {
+    "brandAria": "Tres Arboles home",
+    "navMain": "Main",
+    "navFooter": "Footer",
+    "apps": "Apps",
+    "support": "Support",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "language": "Language",
+    "copyright": "© 2026 Tres Arboles Ltd.",
+    "siteName": "Tres Arboles",
+    "titleSuffix": " — Tres Arboles",
+    "ogImageAlt": "Tres Arboles logo"
+  },
+  "common": {
+    "about": "About",
+    "comingSoon": "Coming soon",
+    "getSupport": "Get support",
+    "read": "Read",
+    "privacyPolicy": "Privacy policy",
+    "termsOfService": "Terms of service",
+    "appStoreBadgeAlt": "Download on the App Store",
+    "company": "Company",
+    "addressLines": [
+      "Tres Arboles Ltd.",
+      "Charlotte, NC",
+      "United States"
+    ],
+    "questionsContact": "Questions? Contact us at {email}"
+  },
+  "apps": {
+    "pure-intervals": {
+      "summary": "An interval timer for any training style. Build custom timed routines for strength, cardio, HIIT, and circuits.",
+      "metaDescription": "Pure Intervals is an interval timer for any training style: strength, cardio, HIIT, and circuits.",
+      "lede": "Your workout. Your timer. Build custom timed routines for any training style, from heavy sets with rest periods to high-intensity cardio intervals.",
+      "features": [
+        {
+          "title": "Bold, glanceable timers",
+          "body": "Large, high-contrast numbers you can read mid-set, across the gym, or while catching your breath on the rower."
+        },
+        {
+          "title": "All your routines, one place",
+          "body": "Save every workout you build. Browse, edit, and launch in a tap so you spend less time setting up."
+        },
+        {
+          "title": "Build it your way",
+          "body": "Stack warm-ups, work sets, rest periods, and repeats into any sequence. If you can time it, you can build it."
+        },
+        {
+          "title": "Private by design",
+          "body": "No account, no tracking, and no internet required. Your workout data stays on your device."
+        }
+      ]
+    },
+    "said-and-done": {
+      "summary": "A to-do list for tracking your tasks day to day and week to week. Add tasks by voice, and keep them in sync across your devices with iCloud. No account needed.",
+      "metaDescription": "Said & Done is a to-do list for tracking your tasks day to day and week to week, with voice entry and optional iCloud sync.",
+      "lede": "A to-do list for tracking your tasks day to day and week to week. Say what you need to do, and it becomes a task.",
+      "features": [
+        {
+          "title": "Day to day, week to week",
+          "body": "Log your to-do items and keep track of them over time, so nothing gets lost between today and next week."
+        },
+        {
+          "title": "Voice to tasks",
+          "body": "Speak naturally and Said & Done turns what you say into tasks, using Apple Intelligence where your device supports it."
+        },
+        {
+          "title": "Sync if you want it",
+          "body": "Turn on iCloud sync to use your list across your Apple devices, or leave it off and keep everything on one device."
+        },
+        {
+          "title": "Private by design",
+          "body": "No account, no tracking, and no analytics. Your tasks are yours, and we never see them."
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Tres Arboles — Mobile apps",
+    "metaDescription": "Tres Arboles Ltd. builds small, focused mobile apps, including Pure Intervals. Find app support, privacy policies, and contact details here.",
+    "ogTitle": "Apps, support, and privacy policies",
+    "headline": "Small, focused apps that do one job well.",
+    "lede": "We're an independent developer of mobile apps for iOS and Android. This site is where you'll find our apps, their policies, and a way to reach us.",
+    "appsHeading": "Our apps",
+    "helpHeading": "Need help with an app?",
+    "helpBody": "Email us and include the app name and your device. We read every message.",
+    "goToSupport": "Go to support"
+  },
+  "support": {
+    "title": "Support",
+    "metaDescription": "Get help with Tres Arboles apps, including Pure Intervals. Contact support by email.",
+    "lede": "Questions, problems, or ideas for one of our apps? Email us and we'll get back to you.",
+    "contactHeading": "Contact us",
+    "includeIntro": "To help us answer quickly, please include:",
+    "includeItems": [
+      "The app name and version",
+      "Your device and OS version",
+      "What you expected, and what happened instead"
+    ],
+    "feedbackHeading": "Feedback",
+    "feedbackBody": "We're always working to improve our apps and would love to hear your thoughts and feature requests. Send them to the support address with the subject line \"Feedback\"."
+  },
+  "privacyIndex": {
+    "title": "Privacy",
+    "metaDescription": "Privacy policies for Tres Arboles apps and this website.",
+    "lede": "Each app has its own privacy policy, because each app handles data differently.",
+    "appPoliciesHeading": "App privacy policies",
+    "websiteHeading": "This website",
+    "websiteBody": "This website does not use cookies, analytics, advertising, or tracking of any kind, and it has no forms or accounts. If you email us, we use your message and email address only to reply to you."
+  },
+  "termsIndex": {
+    "title": "Terms",
+    "metaDescription": "Terms of service for Tres Arboles apps.",
+    "lede": "Each app has its own terms of service."
+  },
+  "legal": {
+    "pure-intervals": {
+      "privacyDescription": "Privacy policy for the Pure Intervals app. Pure Intervals does not collect, store, or share personal data.",
+      "termsDescription": "Terms of service for the Pure Intervals app, operated by Tres Arboles Ltd."
+    },
+    "said-and-done": {
+      "privacyDescription": "Privacy policy for the Said & Done app. Tres Arboles does not collect, store, or share personal data.",
+      "termsDescription": "Terms of service for the Said & Done app, operated by Tres Arboles Ltd."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "eyebrow": "404",
+    "headline": "We couldn't find that page.",
+    "body": "It may have moved. Try the {home} or {support}.",
+    "homeLink": "home page",
+    "supportLink": "support"
+  }
+}

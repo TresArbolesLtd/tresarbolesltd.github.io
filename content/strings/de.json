@@ -1,0 +1,136 @@
+{
+  "chrome": {
+    "brandAria": "Tres Arboles – Startseite",
+    "navMain": "Hauptnavigation",
+    "navFooter": "Fußzeile",
+    "apps": "Apps",
+    "support": "Support",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "language": "Sprache",
+    "copyright": "© 2026 Tres Arboles Ltd.",
+    "siteName": "Tres Arboles",
+    "titleSuffix": " – Tres Arboles",
+    "ogImageAlt": "Logo von Tres Arboles"
+  },
+  "common": {
+    "about": "Über die App",
+    "comingSoon": "Demnächst verfügbar",
+    "getSupport": "Hilfe erhalten",
+    "read": "Lesen",
+    "privacyPolicy": "Datenschutzerklärung",
+    "termsOfService": "Nutzungsbedingungen",
+    "appStoreBadgeAlt": "Laden im App Store",
+    "company": "Unternehmen",
+    "addressLines": [
+      "Tres Arboles Ltd.",
+      "Charlotte, NC",
+      "USA"
+    ],
+    "questionsContact": "Fragen? Schreiben Sie uns an {email}"
+  },
+  "apps": {
+    "pure-intervals": {
+      "summary": "Ein Intervall-Timer für jeden Trainingsstil. Stellen Sie eigene, zeitgesteuerte Routinen für Krafttraining, Cardio, HIIT und Zirkeltraining zusammen.",
+      "metaDescription": "Pure Intervals ist ein Intervall-Timer für jeden Trainingsstil: Krafttraining, Cardio, HIIT und Zirkeltraining.",
+      "lede": "Ihr Training. Ihr Timer. Stellen Sie eigene, zeitgesteuerte Routinen für jeden Trainingsstil zusammen – von schweren Sätzen mit Pausen bis zu hochintensiven Cardio-Intervallen.",
+      "features": [
+        {
+          "title": "Markante Timer, auf einen Blick ablesbar",
+          "body": "Große, kontrastreiche Ziffern, die Sie mitten im Satz, quer durchs Studio oder beim Durchatmen auf dem Rudergerät ablesen können."
+        },
+        {
+          "title": "Alle Routinen an einem Ort",
+          "body": "Speichern Sie jedes Training, das Sie erstellen. Durchsuchen und bearbeiten Sie Ihre Trainings und starten Sie sie mit einem Tippen – so verbringen Sie weniger Zeit mit der Vorbereitung."
+        },
+        {
+          "title": "Ganz nach Ihren Vorstellungen",
+          "body": "Kombinieren Sie Aufwärmphasen, Arbeitssätze, Pausen und Runden in beliebiger Reihenfolge. Was sich mit der Stoppuhr messen lässt, können Sie hier auch erstellen."
+        },
+        {
+          "title": "Von Grund auf privat",
+          "body": "Kein Account, kein Tracking und keine Internetverbindung erforderlich. Ihre Trainingsdaten bleiben auf Ihrem Gerät."
+        }
+      ]
+    },
+    "said-and-done": {
+      "summary": "Eine To-do-Liste, mit der Sie Ihre Aufgaben Tag für Tag und Woche für Woche im Blick behalten. Fügen Sie Aufgaben per Spracheingabe hinzu und halten Sie sie mit iCloud auf all Ihren Geräten synchron. Kein Account erforderlich.",
+      "metaDescription": "Said & Done ist eine To-do-Liste, mit der Sie Ihre Aufgaben Tag für Tag und Woche für Woche im Blick behalten – mit Spracheingabe und optionaler iCloud-Synchronisierung.",
+      "lede": "Eine To-do-Liste, mit der Sie Ihre Aufgaben Tag für Tag und Woche für Woche im Blick behalten. Sagen Sie, was zu tun ist, und daraus wird eine Aufgabe.",
+      "features": [
+        {
+          "title": "Tag für Tag, Woche für Woche",
+          "body": "Erfassen Sie Ihre To-dos und behalten Sie sie im Lauf der Zeit im Blick, damit zwischen heute und nächster Woche nichts verloren geht."
+        },
+        {
+          "title": "Von der Sprache zur Aufgabe",
+          "body": "Sprechen Sie ganz natürlich, und Said & Done macht aus dem Gesagten Aufgaben – mit Apple Intelligence, sofern Ihr Gerät es unterstützt."
+        },
+        {
+          "title": "Synchronisierung nach Wunsch",
+          "body": "Schalten Sie die iCloud-Synchronisierung ein, um Ihre Liste auf all Ihren Apple-Geräten zu nutzen, oder lassen Sie sie aus und behalten Sie alles auf einem Gerät."
+        },
+        {
+          "title": "Von Grund auf privat",
+          "body": "Kein Account, kein Tracking und keine Analyse. Ihre Aufgaben gehören Ihnen, und wir sehen sie nie."
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Tres Arboles – Mobile Apps",
+    "metaDescription": "Tres Arboles Ltd. entwickelt kleine, fokussierte mobile Apps, darunter Pure Intervals. Hier finden Sie App-Support, Datenschutzerklärungen und Kontaktdaten.",
+    "ogTitle": "Apps, Support und Datenschutzerklärungen",
+    "headline": "Kleine, fokussierte Apps, die eine Sache richtig gut machen.",
+    "lede": "Wir sind ein unabhängiger Entwickler mobiler Apps für iOS und Android. Auf dieser Website finden Sie unsere Apps, ihre Richtlinien und eine Möglichkeit, uns zu erreichen.",
+    "appsHeading": "Unsere Apps",
+    "helpHeading": "Brauchen Sie Hilfe bei einer App?",
+    "helpBody": "Schreiben Sie uns eine E-Mail und nennen Sie darin den Namen der App und Ihr Gerät. Wir lesen jede Nachricht.",
+    "goToSupport": "Zum Support"
+  },
+  "support": {
+    "title": "Support",
+    "metaDescription": "Hilfe zu den Apps von Tres Arboles, darunter Pure Intervals. Kontaktieren Sie den Support per E-Mail.",
+    "lede": "Fragen, Probleme oder Ideen zu einer unserer Apps? Schreiben Sie uns eine E-Mail, und wir melden uns bei Ihnen.",
+    "contactHeading": "Kontakt",
+    "includeIntro": "Damit wir Ihnen schnell antworten können, geben Sie bitte Folgendes an:",
+    "includeItems": [
+      "Name und Version der App",
+      "Ihr Gerät und die Version des Betriebssystems",
+      "Was Sie erwartet haben und was stattdessen passiert ist"
+    ],
+    "feedbackHeading": "Feedback",
+    "feedbackBody": "Wir arbeiten ständig daran, unsere Apps zu verbessern, und freuen uns über Ihre Meinung und Ihre Funktionswünsche. Senden Sie sie mit dem Betreff „Feedback“ an die Support-Adresse."
+  },
+  "privacyIndex": {
+    "title": "Datenschutz",
+    "metaDescription": "Datenschutzerklärungen für die Apps von Tres Arboles und diese Website.",
+    "lede": "Jede App hat ihre eigene Datenschutzerklärung, denn jede App geht anders mit Daten um.",
+    "appPoliciesHeading": "Datenschutzerklärungen der Apps",
+    "websiteHeading": "Diese Website",
+    "websiteBody": "Diese Website verwendet keine Cookies, keine Analysedienste, keine Werbung und keinerlei Tracking, und sie hat keine Formulare oder Accounts. Wenn Sie uns eine E-Mail senden, verwenden wir Ihre Nachricht und Ihre E-Mail-Adresse ausschließlich, um Ihnen zu antworten."
+  },
+  "termsIndex": {
+    "title": "Nutzungsbedingungen",
+    "metaDescription": "Nutzungsbedingungen für die Apps von Tres Arboles.",
+    "lede": "Jede App hat ihre eigenen Nutzungsbedingungen."
+  },
+  "legal": {
+    "pure-intervals": {
+      "privacyDescription": "Datenschutzerklärung für die App Pure Intervals. Pure Intervals erhebt und speichert keine personenbezogenen Daten und gibt sie auch nicht weiter.",
+      "termsDescription": "Nutzungsbedingungen für die App Pure Intervals, betrieben von Tres Arboles Ltd."
+    },
+    "said-and-done": {
+      "privacyDescription": "Datenschutzerklärung für die App Said & Done. Tres Arboles erhebt und speichert keine personenbezogenen Daten und gibt sie auch nicht weiter.",
+      "termsDescription": "Nutzungsbedingungen für die App Said & Done, betrieben von Tres Arboles Ltd."
+    }
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "eyebrow": "404",
+    "headline": "Diese Seite konnten wir nicht finden.",
+    "body": "Möglicherweise wurde sie verschoben. Versuchen Sie es auf der {home} oder beim {support}.",
+    "homeLink": "Startseite",
+    "supportLink": "Support"
+  }
+}

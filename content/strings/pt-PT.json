@@ -1,0 +1,136 @@
+{
+  "chrome": {
+    "brandAria": "Página inicial da Tres Arboles",
+    "navMain": "Principal",
+    "navFooter": "Rodapé",
+    "apps": "Aplicações",
+    "support": "Suporte",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "language": "Idioma",
+    "copyright": "© 2026 Tres Arboles Ltd.",
+    "siteName": "Tres Arboles",
+    "titleSuffix": " — Tres Arboles",
+    "ogImageAlt": "Logótipo da Tres Arboles"
+  },
+  "common": {
+    "about": "Acerca de",
+    "comingSoon": "Brevemente",
+    "getSupport": "Obter suporte",
+    "read": "Ler",
+    "privacyPolicy": "Política de privacidade",
+    "termsOfService": "Termos de serviço",
+    "appStoreBadgeAlt": "Descarregar na App Store",
+    "company": "Empresa",
+    "addressLines": [
+      "Tres Arboles Ltd.",
+      "Charlotte, NC",
+      "Estados Unidos"
+    ],
+    "questionsContact": "Tem dúvidas? Contacte-nos através de {email}"
+  },
+  "apps": {
+    "pure-intervals": {
+      "summary": "Um temporizador de intervalos para qualquer estilo de treino. Crie rotinas cronometradas personalizadas para força, cardio, HIIT e circuitos.",
+      "metaDescription": "A Pure Intervals é um temporizador de intervalos para qualquer estilo de treino: força, cardio, HIIT e circuitos.",
+      "lede": "O seu treino. O seu temporizador. Crie rotinas cronometradas personalizadas para qualquer estilo de treino, desde séries pesadas com períodos de descanso a intervalos de cardio de alta intensidade.",
+      "features": [
+        {
+          "title": "Temporizadores legíveis num relance",
+          "body": "Números grandes e de alto contraste que consegue ler a meio de uma série, do outro lado do ginásio ou enquanto recupera o fôlego na máquina de remo."
+        },
+        {
+          "title": "Todas as suas rotinas num só lugar",
+          "body": "Guarde todos os treinos que criar. Consulte-os, edite-os e inicie-os com um toque, para perder menos tempo com preparativos."
+        },
+        {
+          "title": "Crie à sua maneira",
+          "body": "Combine aquecimentos, séries de trabalho, períodos de descanso e ciclos em qualquer sequência. Se o consegue cronometrar, consegue criá-lo."
+        },
+        {
+          "title": "Privacidade desde a conceção",
+          "body": "Sem conta, sem seguimento e sem necessidade de ligação à Internet. Os seus dados de treino ficam no seu dispositivo."
+        }
+      ]
+    },
+    "said-and-done": {
+      "summary": "Uma lista de tarefas para acompanhar o que tem para fazer, dia a dia e semana a semana. Adicione tarefas por voz e mantenha-as sincronizadas entre os seus dispositivos com o iCloud. Não é necessária qualquer conta.",
+      "metaDescription": "A Said & Done é uma lista de tarefas para acompanhar o que tem para fazer, dia a dia e semana a semana, com introdução por voz e sincronização opcional com iCloud.",
+      "lede": "Uma lista de tarefas para acompanhar o que tem para fazer, dia a dia e semana a semana. Diga o que precisa de fazer e isso torna-se uma tarefa.",
+      "features": [
+        {
+          "title": "Dia a dia, semana a semana",
+          "body": "Registe as suas tarefas e acompanhe-as ao longo do tempo, para que nada se perca entre hoje e a próxima semana."
+        },
+        {
+          "title": "Voz para tarefas",
+          "body": "Fale naturalmente e a Said & Done transforma em tarefas aquilo que diz, utilizando Apple Intelligence quando o seu dispositivo é compatível."
+        },
+        {
+          "title": "Sincronize, se quiser",
+          "body": "Ative a sincronização com iCloud para utilizar a sua lista em todos os seus dispositivos Apple, ou deixe-a desativada e mantenha tudo num só dispositivo."
+        },
+        {
+          "title": "Privacidade desde a conceção",
+          "body": "Sem conta, sem seguimento e sem análises. As suas tarefas são suas, e nós nunca as vemos."
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Tres Arboles — Aplicações móveis",
+    "metaDescription": "A Tres Arboles Ltd. cria aplicações móveis pequenas e focadas, incluindo a Pure Intervals. Encontre aqui o suporte das aplicações, as políticas de privacidade e os dados de contacto.",
+    "ogTitle": "Aplicações, suporte e políticas de privacidade",
+    "headline": "Aplicações pequenas e focadas que fazem bem uma única coisa.",
+    "lede": "Somos um programador independente de aplicações móveis para iOS e Android. Neste site encontra as nossas aplicações, as respetivas políticas e uma forma de nos contactar.",
+    "appsHeading": "As nossas aplicações",
+    "helpHeading": "Precisa de ajuda com uma aplicação?",
+    "helpBody": "Envie-nos um e-mail com o nome da aplicação e o seu dispositivo. Lemos todas as mensagens.",
+    "goToSupport": "Ir para o suporte"
+  },
+  "support": {
+    "title": "Suporte",
+    "metaDescription": "Obtenha ajuda com as aplicações da Tres Arboles, incluindo a Pure Intervals. Contacte o suporte por e-mail.",
+    "lede": "Tem dúvidas, problemas ou ideias sobre uma das nossas aplicações? Envie-nos um e-mail e entraremos em contacto consigo.",
+    "contactHeading": "Contacte-nos",
+    "includeIntro": "Para nos ajudar a responder rapidamente, inclua:",
+    "includeItems": [
+      "O nome e a versão da aplicação",
+      "O seu dispositivo e a versão do sistema operativo",
+      "O que esperava que acontecesse e o que aconteceu na realidade"
+    ],
+    "feedbackHeading": "Comentários e sugestões",
+    "feedbackBody": "Estamos sempre a trabalhar para melhorar as nossas aplicações e gostaríamos muito de conhecer as suas opiniões e sugestões de funcionalidades. Envie-as para o endereço de suporte com o assunto \"Feedback\"."
+  },
+  "privacyIndex": {
+    "title": "Privacidade",
+    "metaDescription": "Políticas de privacidade das aplicações da Tres Arboles e deste site.",
+    "lede": "Cada aplicação tem a sua própria política de privacidade, porque cada aplicação trata os dados de forma diferente.",
+    "appPoliciesHeading": "Políticas de privacidade das aplicações",
+    "websiteHeading": "Este site",
+    "websiteBody": "Este site não utiliza cookies, análises, publicidade nem qualquer tipo de seguimento, e não tem formulários nem contas. Se nos enviar um e-mail, utilizamos a sua mensagem e o seu endereço de e-mail apenas para lhe responder."
+  },
+  "termsIndex": {
+    "title": "Termos",
+    "metaDescription": "Termos de serviço das aplicações da Tres Arboles.",
+    "lede": "Cada aplicação tem os seus próprios termos de serviço."
+  },
+  "legal": {
+    "pure-intervals": {
+      "privacyDescription": "Política de privacidade da aplicação Pure Intervals. A Pure Intervals não recolhe, armazena nem partilha dados pessoais.",
+      "termsDescription": "Termos de serviço da aplicação Pure Intervals, operada pela Tres Arboles Ltd."
+    },
+    "said-and-done": {
+      "privacyDescription": "Política de privacidade da aplicação Said & Done. A Tres Arboles não recolhe, armazena nem partilha dados pessoais.",
+      "termsDescription": "Termos de serviço da aplicação Said & Done, operada pela Tres Arboles Ltd."
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "eyebrow": "404",
+    "headline": "Não conseguimos encontrar essa página.",
+    "body": "Pode ter sido movida. Experimente a {home} ou a página de {support}.",
+    "homeLink": "página inicial",
+    "supportLink": "suporte"
+  }
+}

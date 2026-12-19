@@ -1,0 +1,136 @@
+{
+  "chrome": {
+    "brandAria": "Tres Arboles 首页",
+    "navMain": "主要",
+    "navFooter": "页脚",
+    "apps": "App",
+    "support": "支持",
+    "privacy": "隐私",
+    "terms": "条款",
+    "language": "语言",
+    "copyright": "© 2026 Tres Arboles Ltd.",
+    "siteName": "Tres Arboles",
+    "titleSuffix": " — Tres Arboles",
+    "ogImageAlt": "Tres Arboles 标志"
+  },
+  "common": {
+    "about": "关于",
+    "comingSoon": "即将推出",
+    "getSupport": "获取支持",
+    "read": "查看",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "appStoreBadgeAlt": "在 App Store 下载",
+    "company": "公司",
+    "addressLines": [
+      "Tres Arboles Ltd.",
+      "Charlotte, NC",
+      "美国"
+    ],
+    "questionsContact": "有疑问？请通过 {email} 联系我们。"
+  },
+  "apps": {
+    "pure-intervals": {
+      "summary": "一款适用于各种训练方式的间歇计时器。为力量训练、有氧运动、HIIT 和循环训练创建自定义计时流程。",
+      "metaDescription": "Pure Intervals 是一款间歇计时器，适用于力量训练、有氧运动、HIIT 和循环训练等各种训练方式。",
+      "lede": "您的训练，您的计时器。为各种训练方式创建自定义计时流程，从带组间休息的大重量训练，到高强度有氧间歇训练。",
+      "features": [
+        {
+          "title": "醒目易读的计时器",
+          "body": "大号、高对比度的数字，无论是在做组时、隔着整个健身房，还是在划船机上调整呼吸时，都能一眼看清。"
+        },
+        {
+          "title": "所有训练流程，集中一处",
+          "body": "保存您创建的每一个训练。浏览、编辑，轻点一下即可开始，让您少花时间在准备上。"
+        },
+        {
+          "title": "随心搭建",
+          "body": "将热身、训练组、休息时段和重复轮次按任意顺序自由组合。只要能计时，就能搭建。"
+        },
+        {
+          "title": "从设计上保护隐私",
+          "body": "无需账户，没有跟踪，也无需联网。您的训练数据始终保留在您的设备上。"
+        }
+      ]
+    },
+    "said-and-done": {
+      "summary": "一款待办事项 App，帮助您按天、按周跟踪任务。可通过语音添加任务，并通过 iCloud 在您的各台设备之间保持同步。无需账户。",
+      "metaDescription": "Said & Done 是一款待办事项 App，帮助您按天、按周跟踪任务，支持语音输入和可选的 iCloud 同步。",
+      "lede": "一款待办事项 App，帮助您按天、按周跟踪任务。说出您要做的事，它就会变成一项任务。",
+      "features": [
+        {
+          "title": "按天跟进，按周把握",
+          "body": "记录您的待办事项并持续跟踪，从今天到下周，一件事都不会遗漏。"
+        },
+        {
+          "title": "语音转任务",
+          "body": "自然地说出来，Said & Done 就会将您所说的内容转换为任务；在支持的设备上，它会使用 Apple 智能。"
+        },
+        {
+          "title": "按需同步",
+          "body": "开启 iCloud 同步，即可在您的各台 Apple 设备上使用您的列表；也可以不开启，让所有内容都保留在一台设备上。"
+        },
+        {
+          "title": "从设计上保护隐私",
+          "body": "无需账户，没有跟踪，也没有分析。您的任务只属于您，我们绝不会看到。"
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Tres Arboles — 移动 App",
+    "metaDescription": "Tres Arboles Ltd. 开发小而专注的移动 App，包括 Pure Intervals。您可以在此找到 App 支持、隐私政策和联系方式。",
+    "ogTitle": "App、支持与隐私政策",
+    "headline": "小而专注的 App，把一件事做好。",
+    "lede": "我们是一家独立开发商，为 iOS 和 Android 打造移动 App。在这里，您可以找到我们的 App、相关政策，以及联系我们的方式。",
+    "appsHeading": "我们的 App",
+    "helpHeading": "使用 App 时需要帮助？",
+    "helpBody": "请给我们发送电子邮件，并注明 App 名称和您的设备。每一封邮件我们都会认真阅读。",
+    "goToSupport": "前往支持页面"
+  },
+  "support": {
+    "title": "支持",
+    "metaDescription": "获取 Tres Arboles App（包括 Pure Intervals）的使用帮助。通过电子邮件联系支持。",
+    "lede": "对我们的某款 App 有疑问、遇到问题或有新想法？请给我们发送电子邮件，我们会给您回复。",
+    "contactHeading": "联系我们",
+    "includeIntro": "为便于我们快速答复，请提供以下信息：",
+    "includeItems": [
+      "App 名称和版本",
+      "您的设备和操作系统版本",
+      "您预期的结果，以及实际发生的情况"
+    ],
+    "feedbackHeading": "反馈",
+    "feedbackBody": "我们一直在努力改进我们的 App，非常期待听到您的想法和功能建议。请将其发送至支持邮箱，并在邮件主题中注明“Feedback”（反馈）。"
+  },
+  "privacyIndex": {
+    "title": "隐私",
+    "metaDescription": "Tres Arboles App 及本网站的隐私政策。",
+    "lede": "每款 App 都有各自的隐私政策，因为每款 App 处理数据的方式各不相同。",
+    "appPoliciesHeading": "App 隐私政策",
+    "websiteHeading": "本网站",
+    "websiteBody": "本网站不使用 Cookie、分析、广告或任何形式的跟踪，也没有表单或账户。如果您给我们发送电子邮件，我们仅会使用您的邮件内容和电子邮件地址来回复您。"
+  },
+  "termsIndex": {
+    "title": "条款",
+    "metaDescription": "Tres Arboles App 的服务条款。",
+    "lede": "每款 App 都有各自的服务条款。"
+  },
+  "legal": {
+    "pure-intervals": {
+      "privacyDescription": "Pure Intervals App 的隐私政策。Pure Intervals 不收集、不存储、也不共享个人数据。",
+      "termsDescription": "Pure Intervals App 的服务条款，该 App 由 Tres Arboles Ltd. 运营。"
+    },
+    "said-and-done": {
+      "privacyDescription": "Said & Done App 的隐私政策。Tres Arboles 不收集、不存储、也不共享个人数据。",
+      "termsDescription": "Said & Done App 的服务条款，该 App 由 Tres Arboles Ltd. 运营。"
+    }
+  },
+  "notFound": {
+    "title": "未找到页面",
+    "eyebrow": "404",
+    "headline": "我们找不到该页面。",
+    "body": "该页面可能已被移动。请前往{home}或{support}。",
+    "homeLink": "首页",
+    "supportLink": "支持页面"
+  }
+}
