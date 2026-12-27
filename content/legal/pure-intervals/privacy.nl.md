@@ -18,7 +18,7 @@ Vanaf versie 2.0.4 kan Pure Intervals een reservekopie in je eigen iCloud-accoun
 
 De iCloud-reservekopie staat standaard aan als je iCloud Drive gebruikt. Je kunt deze op elk moment uitzetten in de instellingen van de app. Als je dat doet, worden er geen nieuwe reservekopieën meer gemaakt, maar wordt de bestaande niet verwijderd. Ook als je de app verwijdert, blijft de reservekopie bestaan. Je kunt de reservekopie verwijderen in de instellingen voor iCloud-opslag op je apparaat.
 
-Daarnaast worden de gegevens van de app vanaf versie 2.0.4 opgenomen in de reservekopieën van je apparaat zelf, als je die in iCloud of op een computer maakt.
+De trainingen, geschiedenis en instellingen van de app worden niet opgenomen in de reservekopieën van je apparaat zelf. Een diagnostisch logbestand en opgenomen gesproken aanwijzingen kunnen er wel in staan.
 
 ## Trainingen maken van een link of tekst
 

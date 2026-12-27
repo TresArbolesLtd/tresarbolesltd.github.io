@@ -18,7 +18,7 @@ Ab Version 2.0.4 kann Pure Intervals ein Backup in Ihrem eigenen iCloud-Account 
 
 Das iCloud-Backup ist standardmäßig eingeschaltet, wenn Sie iCloud Drive verwenden. Sie können es jederzeit in den Einstellungen der App ausschalten. Dadurch werden keine neuen Backups mehr erstellt, das vorhandene Backup wird jedoch nicht gelöscht. Auch das Löschen der App löscht es nicht. Sie können das Backup in den iCloud-Speichereinstellungen Ihres Geräts löschen.
 
-Unabhängig davon sind die Daten der App ab Version 2.0.4 in den Backups Ihres Geräts enthalten, sofern Sie solche Backups in iCloud oder auf einem Computer erstellen.
+Die Trainings, der Verlauf und die Einstellungen der App sind nicht in den Backups Ihres Geräts enthalten. Ein Diagnoseprotokoll und aufgenommene Sprachansagen können darin enthalten sein.
 
 ## Trainings aus einem Link oder Text erstellen
 

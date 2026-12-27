@@ -18,7 +18,7 @@ Versiosta 2.0.4 alkaen Pure Intervals voi säilyttää varmuuskopion omalla iClo
 
 iCloud-varmuuskopiointi on oletuksena päällä, jos käytät iCloud Drivea. Voit laittaa sen pois päältä milloin tahansa sovelluksen asetuksissa. Tällöin uusia varmuuskopioita ei enää tehdä, mutta olemassa olevaa ei poisteta. Myöskään sovelluksen poistaminen ei poista sitä. Voit poistaa varmuuskopion laitteesi iCloud-tallennustilan asetuksissa.
 
-Lisäksi sovelluksen tiedot sisältyvät versiosta 2.0.4 alkaen laitteesi omiin varmuuskopioihin, jos teet niitä iCloudiin tai tietokoneelle.
+Sovelluksen harjoitukset, historia ja asetukset eivät sisälly laitteesi omiin varmuuskopioihin. Diagnostiikkaloki ja äänitetyt ääniohjeet voivat sisältyä niihin.
 
 ## Harjoitusten luominen linkistä tai tekstistä
 

@@ -18,7 +18,7 @@ Si vous supprimez l’app, ses données sont effacées de votre appareil. Les sa
 
 La sauvegarde iCloud est activée par défaut si vous utilisez iCloud Drive. Vous pouvez la désactiver à tout moment dans les réglages de l’app. La désactiver arrête les nouvelles sauvegardes, mais ne supprime pas celle qui existe ; supprimer l’app ne la supprime pas non plus. Vous pouvez supprimer la sauvegarde dans les réglages de stockage iCloud de votre appareil.
 
-Par ailleurs, à partir de la version 2.0.4, les données de l’app sont incluses dans les sauvegardes de votre appareil, si vous en effectuez dans iCloud ou sur un ordinateur.
+Les entraînements, l’historique et les réglages de l’app ne sont pas inclus dans les sauvegardes de votre appareil. Un journal de diagnostic et les annonces vocales enregistrées peuvent l’être.
 
 ## Créer des entraînements à partir d’un lien ou d’un texte
 

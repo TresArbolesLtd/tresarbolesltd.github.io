@@ -18,7 +18,7 @@ A partir da versão 2.0.4, a Pure Intervals pode guardar uma cópia de seguranç
 
 A cópia de segurança na iCloud está ativada por predefinição se o utilizador usar a iCloud Drive. Pode ser desativada a qualquer momento nas definições da aplicação. Desativá-la interrompe novas cópias de segurança, mas não apaga a existente; apagar a aplicação também não a apaga. O utilizador pode apagar a cópia de segurança nas definições de armazenamento da iCloud do seu dispositivo.
 
-Além disso, a partir da versão 2.0.4, os dados da aplicação são incluídos nas cópias de segurança do próprio dispositivo, se o utilizador as fizer na iCloud ou num computador.
+Os treinos, o histórico e as definições da aplicação não são incluídos nas cópias de segurança do próprio dispositivo. Um registo de diagnóstico e os avisos de voz gravados podem ser incluídos.
 
 ## Criar treinos a partir de uma ligação ou de texto
 

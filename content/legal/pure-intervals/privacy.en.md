@@ -16,7 +16,7 @@ From version 2.0.4, Pure Intervals can keep a backup in your own iCloud account 
 
 iCloud backup is on by default if you use iCloud Drive. You can turn it off at any time in the app's Settings. Turning it off stops new backups but does not delete the existing one, and neither does deleting the app. You can delete the backup in your device's iCloud storage settings.
 
-Separately, from version 2.0.4, the app's data is included in your device's own backups, if you make them to iCloud or a computer.
+The app's workouts, history and settings are not included in your device's own backups. A diagnostic log and recorded voice cues may be.
 
 ## Creating Workouts from a Link or Text
 

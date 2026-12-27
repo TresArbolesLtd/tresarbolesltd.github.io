@@ -18,7 +18,7 @@ Från och med version 2.0.4 kan Pure Intervals spara en säkerhetskopia i ditt e
 
 iCloud-säkerhetskopiering är på som standard om du använder iCloud Drive. Du kan stänga av den när som helst i appens inställningar. Då skapas inga nya säkerhetskopior, men den befintliga raderas inte. Den raderas inte heller om du raderar appen. Du kan radera säkerhetskopian i inställningarna för iCloud-lagring på din enhet.
 
-Från och med version 2.0.4 ingår appens data dessutom i enhetens egna säkerhetskopior, om du gör sådana i iCloud eller på en dator.
+Appens träningspass, historik och inställningar ingår inte i enhetens egna säkerhetskopior. En diagnostiklogg och inspelade röstmeddelanden kan ingå.
 
 ## Skapa träningspass från en länk eller text
 

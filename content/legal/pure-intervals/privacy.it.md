@@ -18,7 +18,7 @@ A partire dalla versione 2.0.4, Pure Intervals può conservare un backup nel Suo
 
 Il backup su iCloud è attivo per impostazione predefinita se utilizza iCloud Drive. Può disattivarlo in qualsiasi momento nelle impostazioni dell’app. Disattivandolo non vengono più creati nuovi backup, ma quello esistente non viene eliminato; nemmeno l’eliminazione dell’app lo elimina. Può eliminare il backup nelle impostazioni dello spazio iCloud del Suo dispositivo.
 
-Separatamente, a partire dalla versione 2.0.4, i dati dell’app sono inclusi nei backup del Suo dispositivo, se li esegue su iCloud o su un computer.
+Gli allenamenti, la cronologia e le impostazioni dell’app non sono inclusi nei backup del Suo dispositivo. Possono esserlo un registro diagnostico e i segnali vocali registrati.
 
 ## Creare allenamenti da un link o da un testo
 

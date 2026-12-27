@@ -18,7 +18,7 @@ A partir de la versión 2.0.4, Pure Intervals puede guardar una copia de segurid
 
 La copia de seguridad en iCloud está activada de forma predeterminada si usa iCloud Drive. Puede desactivarla en cualquier momento en los ajustes de la app. Al desactivarla se dejan de crear copias nuevas, pero no se elimina la existente; eliminar la app tampoco la elimina. Puede eliminar la copia en los ajustes de almacenamiento de iCloud de su dispositivo.
 
-Por otra parte, a partir de la versión 2.0.4, los datos de la app se incluyen en las copias de seguridad de su propio dispositivo, si las hace en iCloud o en una computadora.
+Los entrenamientos, el historial y los ajustes de la app no se incluyen en las copias de seguridad de su propio dispositivo. Es posible que se incluyan un registro de diagnóstico y las indicaciones de voz grabadas.
 
 ## Crear entrenamientos a partir de un enlace o texto
 
