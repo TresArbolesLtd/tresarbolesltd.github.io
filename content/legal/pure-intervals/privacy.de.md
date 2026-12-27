@@ -6,15 +6,29 @@ Bei der Entwicklung von Pure Intervals hat Ihre Privatsphäre höchste Prioritä
 
 Pure Intervals gehört Tres Arboles Ltd. und wird von Tres Arboles Ltd. betrieben.
 
-## Ausschließlich lokale Speicherung
+## Wo Ihre Daten gespeichert werden
 
-Alle Ihre Trainingsdaten, Einstellungen und Ihr Verlauf werden ausschließlich auf Ihrem Gerät gespeichert. Es wird niemals etwas auf unsere Server hochgeladen oder an einen Dienst eines Drittanbieters übertragen.
+Ihre Trainings, Ihre Einstellungen und Ihr Verlauf werden auf Ihrem Gerät gespeichert. Es wird niemals etwas auf unsere Server hochgeladen. Ab Version 2.0.4 kann zusätzlich eine Kopie in Ihrer eigenen iCloud aufbewahrt werden, wie unten beschrieben.
 
-Wenn Sie die App löschen, werden alle Ihre Daten dauerhaft von Ihrem Gerät entfernt.
+Wenn Sie die App löschen, werden ihre Daten von Ihrem Gerät entfernt. Backups in iCloud oder auf Ihrem Computer können bestehen bleiben, bis Sie sie löschen.
 
-## Keine Internetverbindung erforderlich
+## iCloud-Backup
 
-Pure Intervals funktioniert vollständig offline. Die App stellt keinerlei Netzwerkanfragen, um Ihre personenbezogenen Daten zu senden oder zu empfangen. Ihre Trainings bleiben auf Ihrem Gerät und allein bei Ihnen.
+Ab Version 2.0.4 kann Pure Intervals ein Backup in Ihrem eigenen iCloud-Account aufbewahren, damit Sie es auf einem neuen iPhone wiederherstellen können. Das Backup enthält Ihre Trainings, Sammlungen, Vorlagen, Ihren Verlauf und Ihre Einstellungen. Gesundheitsdaten wie Herzfrequenz und aktive Energie sind nicht enthalten. Außerdem werden das Datum des Backups, die App-Version, die Angabe, ob es sich um ein iPhone oder iPad handelt, eine von Apple für unsere Apps vergebene Gerätekennung und eine zufällige ID gespeichert. Das Backup wird von Apple im privaten Ordner der App in Ihrer iCloud gespeichert. Wir haben keinen Zugriff darauf.
+
+Das iCloud-Backup ist standardmäßig eingeschaltet, wenn Sie iCloud Drive verwenden. Sie können es jederzeit in den Einstellungen der App ausschalten. Dadurch werden keine neuen Backups mehr erstellt, das vorhandene Backup wird jedoch nicht gelöscht. Auch das Löschen der App löscht es nicht. Sie können das Backup in den iCloud-Speichereinstellungen Ihres Geräts löschen.
+
+Unabhängig davon sind die Daten der App ab Version 2.0.4 in den Backups Ihres Geräts enthalten, sofern Sie solche Backups in iCloud oder auf einem Computer erstellen.
+
+## Trainings aus einem Link oder Text erstellen
+
+Ab Version 2.0.4 können Sie ein Training aus einer Webseite oder aus eingefügtem Text erstellen. Wenn Sie einen Link eingeben, lädt Ihr Gerät diese Seite nach Ihrer Bestätigung direkt von der Website. Die Anfrage läuft nicht über unsere Server. Wie bei jedem Besuch einer Website kann die Website Ihre IP-Adresse und die Spracheinstellungen Ihres Geräts sehen, und es gilt ihre eigene Datenschutzrichtlinie. Die App sendet keine Cookies.
+
+Die Seite oder der Text wird auf Ihrem Gerät ausgewertet und weder an uns noch an einen KI-Dienst gesendet. Die App speichert weder den Link noch die Seite noch den eingefügten Text. Gespeichert wird nur das Training, wenn Sie es sichern.
+
+## Internetnutzung
+
+Die Trainings-Timer funktionieren offline. Die App nutzt das Internet nur für das iCloud-Backup, zum Laden einer Webseite, die sie auf Ihren Wunsch lesen soll, für Käufe im App Store und zum Öffnen unserer Website.
 
 ## Kein Tracking, keine Analyse
 
@@ -44,6 +58,6 @@ Der kostenlose Probezeitraum und die einmalige Freischaltung werden von Apple ü
 
 Sollten wir diese Datenschutzerklärung jemals aktualisieren, werden die Änderungen auf dieser Seite veröffentlicht. An unserer Zusage, Ihre Daten nicht zu erheben, wird sich nichts ändern.
 
-Zuletzt aktualisiert: 19. Dezember 2026
+Zuletzt aktualisiert: 27. Dezember 2026
 
 Fragen? Schreiben Sie uns an privacy@tresarbolesltd.com

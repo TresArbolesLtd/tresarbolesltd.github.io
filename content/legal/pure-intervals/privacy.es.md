@@ -6,15 +6,29 @@ Pure Intervals está diseñada con su privacidad como máxima prioridad. No reco
 
 Pure Intervals es propiedad de Tres Arboles Ltd., que también la opera.
 
-## Solo almacenamiento local
+## Dónde se almacenan sus datos
 
-Todos sus datos de entrenamiento, ajustes e historial se almacenan exclusivamente en su dispositivo. Nunca se sube nada a nuestros servidores ni a ningún servicio de terceros.
+Sus entrenamientos, ajustes e historial se almacenan en su dispositivo. Nunca se sube nada a nuestros servidores. A partir de la versión 2.0.4, también se puede guardar una copia en su propio iCloud, como se describe más abajo.
 
-Si elimina la app, todos sus datos se eliminan de forma permanente de su dispositivo.
+Si elimina la app, sus datos se eliminan de su dispositivo. Las copias de seguridad en iCloud o en su computadora pueden permanecer hasta que usted las elimine.
 
-## No se requiere internet
+## Copia de seguridad en iCloud
 
-Pure Intervals funciona completamente sin conexión. La app no realiza ninguna solicitud de red para enviar o recibir sus datos personales. Sus entrenamientos permanecen en su dispositivo y son solo suyos.
+A partir de la versión 2.0.4, Pure Intervals puede guardar una copia de seguridad en su propia cuenta de iCloud para que pueda restaurarla en un iPhone nuevo. La copia contiene sus entrenamientos, colecciones, plantillas, historial y ajustes. No incluye datos de salud, como la frecuencia cardiaca y la energía activa. También registra la fecha de la copia, la versión de la app, si el dispositivo es un iPhone o un iPad, un identificador del dispositivo que Apple asigna para nuestras apps y un identificador aleatorio. Apple la almacena en la carpeta privada de la app en su iCloud. Nosotros no tenemos acceso a ella.
+
+La copia de seguridad en iCloud está activada de forma predeterminada si usa iCloud Drive. Puede desactivarla en cualquier momento en los ajustes de la app. Al desactivarla se dejan de crear copias nuevas, pero no se elimina la existente; eliminar la app tampoco la elimina. Puede eliminar la copia en los ajustes de almacenamiento de iCloud de su dispositivo.
+
+Por otra parte, a partir de la versión 2.0.4, los datos de la app se incluyen en las copias de seguridad de su propio dispositivo, si las hace en iCloud o en una computadora.
+
+## Crear entrenamientos a partir de un enlace o texto
+
+A partir de la versión 2.0.4, puede crear un entrenamiento a partir de una página web o de un texto que pegue. Si introduce un enlace, su dispositivo descarga esa página directamente del sitio web cuando usted lo confirma. La solicitud no pasa por nuestros servidores. Como en cualquier visita a un sitio web, el sitio puede ver su dirección IP y los ajustes de idioma de su dispositivo, y se aplica su propia política de privacidad. La app no envía cookies.
+
+La página o el texto se lee en su dispositivo y no se envía ni a nosotros ni a ningún servicio de IA. La app no conserva el enlace, la página ni el texto pegado. Solo conserva el entrenamiento, si usted lo guarda.
+
+## Uso de internet
+
+Los temporizadores de entrenamiento funcionan sin conexión. La app usa internet solo para la copia de seguridad en iCloud, para descargar una página web que usted le pida leer, para las compras en el App Store y para abrir nuestro sitio web.
 
 ## Sin rastreo ni análisis
 
@@ -44,6 +58,6 @@ La prueba gratuita y el desbloqueo de pago único son gestionados por Apple a tr
 
 Si alguna vez actualizamos esta política de privacidad, los cambios se reflejarán en esta página. Nuestro compromiso de no recopilar sus datos no cambiará.
 
-Última actualización: 19 de diciembre de 2026
+Última actualización: 27 de diciembre de 2026
 
 ¿Tiene preguntas? Contáctenos en privacy@tresarbolesltd.com

@@ -6,15 +6,29 @@ Pure Intervals est conçue en faisant de votre vie privée une priorité absolue
 
 Pure Intervals est détenue et exploitée par Tres Arboles Ltd.
 
-## Stockage local uniquement
+## Où vos données sont stockées
 
-Toutes vos données d’entraînement, vos réglages et votre historique sont stockés exclusivement sur votre appareil. Rien n’est jamais envoyé vers nos serveurs ni vers un service tiers.
+Vos entraînements, vos réglages et votre historique sont stockés sur votre appareil. Rien n’est jamais envoyé vers nos serveurs. À partir de la version 2.0.4, une copie peut aussi être conservée dans votre propre iCloud, comme décrit ci-dessous.
 
-Si vous supprimez l’app, toutes vos données sont définitivement effacées de votre appareil.
+Si vous supprimez l’app, ses données sont effacées de votre appareil. Les sauvegardes dans iCloud ou sur votre ordinateur peuvent subsister jusqu’à ce que vous les supprimiez.
 
-## Aucune connexion Internet requise
+## Sauvegarde iCloud
 
-Pure Intervals fonctionne entièrement hors ligne. L’app n’effectue aucune requête réseau pour envoyer ou recevoir vos données personnelles. Vos entraînements restent sur votre appareil et n’appartiennent qu’à vous.
+À partir de la version 2.0.4, Pure Intervals peut conserver une sauvegarde dans votre propre compte iCloud afin que vous puissiez la restaurer sur un nouvel iPhone. La sauvegarde contient vos entraînements, collections, modèles, historique et réglages. Elle ne comprend pas de données de santé, comme la fréquence cardiaque et l’énergie active. Elle enregistre également la date de la sauvegarde, la version de l’app, le type d’appareil (iPhone ou iPad), un identifiant de l’appareil attribué par Apple pour nos apps et un identifiant aléatoire. Elle est stockée par Apple dans le dossier privé de l’app dans votre iCloud. Nous n’y avons pas accès.
+
+La sauvegarde iCloud est activée par défaut si vous utilisez iCloud Drive. Vous pouvez la désactiver à tout moment dans les réglages de l’app. La désactiver arrête les nouvelles sauvegardes, mais ne supprime pas celle qui existe ; supprimer l’app ne la supprime pas non plus. Vous pouvez supprimer la sauvegarde dans les réglages de stockage iCloud de votre appareil.
+
+Par ailleurs, à partir de la version 2.0.4, les données de l’app sont incluses dans les sauvegardes de votre appareil, si vous en effectuez dans iCloud ou sur un ordinateur.
+
+## Créer des entraînements à partir d’un lien ou d’un texte
+
+À partir de la version 2.0.4, vous pouvez créer un entraînement à partir d’une page web ou d’un texte que vous collez. Si vous saisissez un lien, votre appareil télécharge cette page directement depuis le site web lorsque vous confirmez. La requête ne passe pas par nos serveurs. Comme lors de toute visite d’un site web, le site peut voir votre adresse IP et les réglages de langue de votre appareil, et sa propre politique de confidentialité s’applique. L’app n’envoie pas de cookies.
+
+La page ou le texte est lu sur votre appareil et n’est transmis ni à nous ni à un service d’IA. L’app ne conserve ni le lien, ni la page, ni le texte collé. Elle ne conserve que l’entraînement, si vous l’enregistrez.
+
+## Utilisation d’Internet
+
+Les minuteurs d’entraînement fonctionnent hors ligne. L’app utilise Internet uniquement pour la sauvegarde iCloud, pour télécharger une page web que vous lui demandez de lire, pour les achats dans l’App Store et pour ouvrir notre site web.
 
 ## Ni suivi ni analyse
 
@@ -44,6 +58,6 @@ L’essai gratuit et le déblocage par achat unique sont gérés par Apple via l
 
 Si nous modifions un jour la présente politique de confidentialité, les modifications apparaîtront sur cette page. Notre engagement à ne pas collecter vos données ne changera pas.
 
-Dernière mise à jour : 19 décembre 2026
+Dernière mise à jour : 27 décembre 2026
 
 Des questions ? Contactez-nous à l’adresse privacy@tresarbolesltd.com

@@ -6,15 +6,29 @@ Bij het ontwerp van Pure Intervals staat je privacy voorop. We verzamelen, bewar
 
 Pure Intervals is eigendom van en wordt beheerd door Tres Arboles Ltd.
 
-## Alleen lokale opslag
+## Waar je gegevens worden bewaard
 
-Al je trainingsgegevens, instellingen en geschiedenis worden uitsluitend op je apparaat bewaard. Er wordt nooit iets geüpload naar onze servers of naar een dienst van derden.
+Je trainingen, instellingen en geschiedenis worden op je apparaat bewaard. Er wordt nooit iets geüpload naar onze servers. Vanaf versie 2.0.4 kan er ook een kopie in je eigen iCloud worden bewaard, zoals hieronder beschreven.
 
-Als je de app verwijdert, worden al je gegevens permanent van je apparaat verwijderd.
+Als je de app verwijdert, worden de gegevens van de app van je apparaat verwijderd. Reservekopieën in iCloud of op je computer kunnen blijven bestaan totdat je ze verwijdert.
 
-## Geen internet nodig
+## iCloud-reservekopie
 
-Pure Intervals werkt volledig offline. De app doet geen netwerkverzoeken om je persoonsgegevens te verzenden of te ontvangen. Je trainingen blijven op je apparaat en zijn alleen van jou.
+Vanaf versie 2.0.4 kan Pure Intervals een reservekopie in je eigen iCloud-account bewaren, zodat je die op een nieuwe iPhone kunt terugzetten. De reservekopie bevat je trainingen, collecties, sjablonen, geschiedenis en instellingen. Gezondheidsgegevens, zoals hartslag en actieve energie, zijn niet inbegrepen. Ook worden de datum van de reservekopie, de appversie, of het apparaat een iPhone of iPad is, een door Apple voor onze apps toegewezen apparaat-ID en een willekeurige ID vastgelegd. De reservekopie wordt door Apple bewaard in de privémap van de app in je iCloud. Wij hebben er geen toegang toe.
+
+De iCloud-reservekopie staat standaard aan als je iCloud Drive gebruikt. Je kunt deze op elk moment uitzetten in de instellingen van de app. Als je dat doet, worden er geen nieuwe reservekopieën meer gemaakt, maar wordt de bestaande niet verwijderd. Ook als je de app verwijdert, blijft de reservekopie bestaan. Je kunt de reservekopie verwijderen in de instellingen voor iCloud-opslag op je apparaat.
+
+Daarnaast worden de gegevens van de app vanaf versie 2.0.4 opgenomen in de reservekopieën van je apparaat zelf, als je die in iCloud of op een computer maakt.
+
+## Trainingen maken van een link of tekst
+
+Vanaf versie 2.0.4 kun je een training maken van een webpagina of van tekst die je plakt. Als je een link invoert, downloadt je apparaat die pagina rechtstreeks van de website zodra je bevestigt. Het verzoek loopt niet via onze servers. Net als bij elk websitebezoek kan de site je IP-adres en de taalinstellingen van je apparaat zien, en geldt het eigen privacybeleid van die site. De app verstuurt geen cookies.
+
+De pagina of tekst wordt op je apparaat gelezen en wordt niet naar ons of naar een AI-dienst verzonden. De app bewaart de link, de pagina en de geplakte tekst niet. Alleen de training wordt bewaard, als je die opslaat.
+
+## Internetgebruik
+
+Trainingstimers werken offline. De app gebruikt het internet alleen voor de iCloud-reservekopie, voor het downloaden van een webpagina die je de app laat lezen, voor aankopen in de App Store en voor het openen van onze website.
 
 ## Geen tracking of analyse
 
@@ -44,6 +58,6 @@ De gratis proefperiode en de eenmalige ontgrendeling worden door Apple afgehande
 
 Als we dit privacybeleid ooit bijwerken, worden de wijzigingen op deze pagina weergegeven. Onze toezegging om je gegevens niet te verzamelen, verandert niet.
 
-Laatst bijgewerkt: 19 december 2026
+Laatst bijgewerkt: 27 december 2026
 
 Vragen? Neem contact met ons op via privacy@tresarbolesltd.com

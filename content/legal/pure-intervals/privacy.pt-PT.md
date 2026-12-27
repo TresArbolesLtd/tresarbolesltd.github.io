@@ -6,15 +6,29 @@ A Pure Intervals foi concebida tendo a privacidade do utilizador como prioridade
 
 A Pure Intervals é detida e operada pela Tres Arboles Ltd.
 
-## Apenas armazenamento local
+## Onde são armazenados os dados do utilizador
 
-Todos os dados de treino, definições e histórico do utilizador são armazenados exclusivamente no seu dispositivo. Nunca é carregado nada para os nossos servidores nem para qualquer serviço de terceiros.
+Os treinos, as definições e o histórico do utilizador são armazenados no seu dispositivo. Nunca é carregado nada para os nossos servidores. A partir da versão 2.0.4, também pode ser guardada uma cópia na iCloud do próprio utilizador, conforme descrito abaixo.
 
-Se o utilizador apagar a aplicação, todos os seus dados são removidos permanentemente do dispositivo.
+Se o utilizador apagar a aplicação, os dados desta são removidos do dispositivo. As cópias de segurança na iCloud ou no computador podem permanecer até que o utilizador as apague.
 
-## Não é necessária ligação à Internet
+## Cópia de segurança na iCloud
 
-A Pure Intervals funciona inteiramente sem ligação à Internet. A aplicação não efetua quaisquer pedidos de rede para enviar ou receber os dados pessoais do utilizador. Os seus treinos permanecem no seu dispositivo e são apenas seus.
+A partir da versão 2.0.4, a Pure Intervals pode guardar uma cópia de segurança na conta iCloud do próprio utilizador, para que este a possa restaurar num novo iPhone. A cópia de segurança contém os treinos, as coleções, os modelos, o histórico e as definições do utilizador. Não inclui dados de saúde, como a frequência cardíaca e a energia ativa. Regista também a data da cópia de segurança, a versão da aplicação, se o dispositivo é um iPhone ou um iPad, um identificador do dispositivo atribuído pela Apple para as nossas aplicações e um ID aleatório. É armazenada pela Apple na pasta privada da aplicação na iCloud do utilizador. Nós não temos acesso à mesma.
+
+A cópia de segurança na iCloud está ativada por predefinição se o utilizador usar a iCloud Drive. Pode ser desativada a qualquer momento nas definições da aplicação. Desativá-la interrompe novas cópias de segurança, mas não apaga a existente; apagar a aplicação também não a apaga. O utilizador pode apagar a cópia de segurança nas definições de armazenamento da iCloud do seu dispositivo.
+
+Além disso, a partir da versão 2.0.4, os dados da aplicação são incluídos nas cópias de segurança do próprio dispositivo, se o utilizador as fizer na iCloud ou num computador.
+
+## Criar treinos a partir de uma ligação ou de texto
+
+A partir da versão 2.0.4, o utilizador pode criar um treino a partir de uma página web ou de texto colado. Se introduzir uma ligação, o seu dispositivo descarrega essa página diretamente do site quando o utilizador confirma. O pedido não passa pelos nossos servidores. Tal como em qualquer visita a um site, o site pode ver o endereço IP do utilizador e as definições de idioma do dispositivo, e aplica-se a política de privacidade desse site. A aplicação não envia cookies.
+
+A página ou o texto é lido no dispositivo do utilizador e não é enviado para nós nem para qualquer serviço de IA. A aplicação não guarda a ligação, a página nem o texto colado. Guarda apenas o treino, se o utilizador o guardar.
+
+## Utilização da Internet
+
+Os temporizadores de treino funcionam sem ligação à Internet. A aplicação utiliza a Internet apenas para a cópia de segurança na iCloud, para descarregar uma página web que o utilizador lhe peça para ler, para compras na App Store e para abrir o nosso site.
 
 ## Sem seguimento nem análises
 
@@ -44,6 +58,6 @@ O período experimental gratuito e o desbloqueio por compra única são tratados
 
 Se alguma vez atualizarmos esta política de privacidade, as alterações serão refletidas nesta página. O nosso compromisso de não recolher os dados do utilizador não se alterará.
 
-Última atualização: 19 de dezembro de 2026
+Última atualização: 27 de dezembro de 2026
 
 Tem dúvidas? Contacte-nos através de privacy@tresarbolesltd.com

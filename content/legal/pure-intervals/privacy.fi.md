@@ -6,15 +6,29 @@ Pure Intervals on suunniteltu niin, että yksityisyytesi on etusijalla. Emme ker
 
 Pure Intervals -sovelluksen omistaa ja sitä ylläpitää Tres Arboles Ltd.
 
-## Tiedot tallennetaan vain laitteelle
+## Missä tietosi säilytetään
 
-Kaikki harjoitustietosi, asetuksesi ja historiasi tallennetaan yksinomaan laitteellesi. Mitään ei koskaan ladata palvelimillemme eikä minkään kolmannen osapuolen palveluun.
+Harjoituksesi, asetuksesi ja historiasi tallennetaan laitteellesi. Mitään ei koskaan ladata palvelimillemme. Versiosta 2.0.4 alkaen kopio voidaan säilyttää myös omassa iCloudissasi alla kuvatulla tavalla.
 
-Jos poistat sovelluksen, kaikki tietosi poistetaan pysyvästi laitteeltasi.
+Jos poistat sovelluksen, sen tiedot poistetaan laitteeltasi. iCloudissa tai tietokoneellasi olevat varmuuskopiot voivat säilyä, kunnes poistat ne.
 
-## Internetyhteyttä ei tarvita
+## iCloud-varmuuskopiointi
 
-Pure Intervals toimii täysin ilman verkkoyhteyttä. Sovellus ei tee verkkopyyntöjä henkilötietojesi lähettämiseksi tai vastaanottamiseksi. Harjoituksesi pysyvät laitteellasi ja ovat vain sinun.
+Versiosta 2.0.4 alkaen Pure Intervals voi säilyttää varmuuskopion omalla iCloud-tililläsi, jotta voit palauttaa sen uuteen iPhoneen. Varmuuskopio sisältää harjoituksesi, kokoelmasi, mallisi, historiasi ja asetuksesi. Se ei sisällä terveystietoja, kuten sykettä ja aktiivista energiaa. Siihen tallennetaan myös varmuuskopion päivämäärä, sovelluksen versio, tieto siitä, onko laite iPhone vai iPad, Applen sovelluksillemme antama laitetunniste sekä satunnainen tunniste. Apple säilyttää varmuuskopion sovelluksen yksityisessä kansiossa iCloudissasi. Meillä ei ole pääsyä siihen.
+
+iCloud-varmuuskopiointi on oletuksena päällä, jos käytät iCloud Drivea. Voit laittaa sen pois päältä milloin tahansa sovelluksen asetuksissa. Tällöin uusia varmuuskopioita ei enää tehdä, mutta olemassa olevaa ei poisteta. Myöskään sovelluksen poistaminen ei poista sitä. Voit poistaa varmuuskopion laitteesi iCloud-tallennustilan asetuksissa.
+
+Lisäksi sovelluksen tiedot sisältyvät versiosta 2.0.4 alkaen laitteesi omiin varmuuskopioihin, jos teet niitä iCloudiin tai tietokoneelle.
+
+## Harjoitusten luominen linkistä tai tekstistä
+
+Versiosta 2.0.4 alkaen voit luoda harjoituksen verkkosivusta tai liittämästäsi tekstistä. Jos annat linkin, laitteesi lataa sivun suoraan verkkosivustolta, kun vahvistat toiminnon. Pyyntö ei kulje palvelimiemme kautta. Kuten aina verkkosivustolla käytäessä, sivusto voi nähdä IP-osoitteesi ja laitteesi kieliasetukset, ja siihen sovelletaan sivuston omaa tietosuojakäytäntöä. Sovellus ei lähetä evästeitä.
+
+Sivu tai teksti luetaan laitteellasi, eikä sitä lähetetä meille eikä millekään tekoälypalvelulle. Sovellus ei säilytä linkkiä, sivua eikä liitettyä tekstiä. Se säilyttää vain harjoituksen, jos tallennat sen.
+
+## Internetin käyttö
+
+Harjoitusajastimet toimivat ilman verkkoyhteyttä. Sovellus käyttää internetiä vain iCloud-varmuuskopiointiin, pyytämäsi verkkosivun lataamiseen, App Store -ostoihin ja verkkosivustomme avaamiseen.
 
 ## Ei seurantaa eikä analytiikkaa
 
@@ -44,6 +58,6 @@ Apple käsittelee ilmaisen kokeilun ja toiminnot avaavan kertaostoksen App Store
 
 Jos päivitämme tätä tietosuojakäytäntöä, muutokset näkyvät tällä sivulla. Sitoumuksemme olla keräämättä tietojasi ei muutu.
 
-Päivitetty viimeksi: 19.12.2026
+Päivitetty viimeksi: 27.12.2026
 
 Kysyttävää? Lähetä meille sähköpostia osoitteeseen privacy@tresarbolesltd.com
