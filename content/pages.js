@@ -22,7 +22,7 @@ const APPS = [
     slug: "said-and-done",
     name: "Said & Done",
     icon: "assets/apps/said-and-done.png",
-    store: null,
+    store: "https://apps.apple.com/us/app/said-done-to-do-list/id6835702430",
   },
 ];
 
